@@ -1,6 +1,6 @@
 [fuzz.metrics]
 enabled = true
-
+dashboard = true
 
 [[fuzz.programs]]
 address = "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN"

@@ -12,6 +12,7 @@ solana-sdk = "~2.0"
 
 [dependencies.trident-fuzz]
 version = "0.11.0"
+features = ["token"]
 
 [[bin]]
 name = "fuzz_0"
