@@ -25,8 +25,9 @@ impl FuzzTest {
 
     #[init]
     fn start(&mut self) {
-        // perform any initialization here, this method will be executed
-        // at start of each iteration
+        let mut ix = CreateClaimFeeOperatorTransaction::build(&mut self.trident, &mut self.fuzz_accounts);
+
+        self.trident.execute_transaction(&mut ix, Some("CreateClaimFeeOperator"));
     }
 
     #[flow]

@@ -18,7 +18,8 @@ pub struct CreateClaimFeeOperatorInstruction {
 pub struct CreateClaimFeeOperatorInstructionAccounts {
     #[account(mut)]
     pub claim_fee_operator: TridentAccount,
-
+    
+    #[account(mut)]
     pub operator: TridentAccount,
 
     #[account(mut, signer)]
@@ -27,8 +28,10 @@ pub struct CreateClaimFeeOperatorInstructionAccounts {
     #[account(address = "11111111111111111111111111111111")]
     pub system_program: TridentAccount,
 
+    #[account(mut)]
     pub event_authority: TridentAccount,
 
+    #[account(mut)]
     pub program: TridentAccount,
 }
 
